@@ -69,8 +69,8 @@ export default function Home() {
           addressCountry: "CD",
         },
         sameAs: [
-          "https://github.com/jupi-z",
-          "https://www.linkedin.com/in/ameno-kizele-3b8322360",
+          "https://github.com/Monarque952",
+          "https://www.linkedin.com/in/ameno-kizele",
         ],
         knowsAbout: [
           "Développement logiciel",
