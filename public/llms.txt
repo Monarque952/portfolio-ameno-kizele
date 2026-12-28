@@ -12,8 +12,8 @@ Ce portfolio présente le parcours, la méthode de travail, les domaines techniq
 - [Contact](https://ameno.monarquegrp.com/contact): coordonnées pour un poste, un projet ou une collaboration.
 
 ## Profil et travaux
-- GitHub : https://github.com/jupi-z
-- LinkedIn : https://www.linkedin.com/in/ameno-kizele-3b8322360
+- GitHub : https://github.com/Monarque952
+- LinkedIn : https://www.linkedin.com/in/ameno-kizele
 - Les études de cas distinguent code consultable, preuves techniques, démos locales et éléments non déclarés en production. Ne pas présenter un démonstrateur ou un statut de projet comme une disponibilité commerciale non confirmée.
 
 ## Données structurées et exploration
